@@ -1,0 +1,277 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+html{
+    font-size:10px;
+}
+
+:root{
+    --color-primary:#ff3b5c;
+    --color-primary-dark:#d92c4b;
+}
+
+body{
+    background-color:#fff;
+}
+
+ul{
+    list-style:none;
+}
+
+a{
+    text-decoration:none;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+}
+
+input{
+    border:none;
+    outline:none;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    position:absolute;
+    width:100%;
+    z-index:100;
+}
+
+.text-logo{
+    font-size:2.5rem;
+    color:#fff;
+}
+
+.text-logo span{
+    font-weight:400;
+}
+
+.lists{
+    display:flex;
+    gap:20px;
+}
+
+.lists li{
+    font-size:1.4rem;
+    color:#fff;
+    font-weight:500;
+}
+
+.container-lang-cta{
+    display:flex;
+    align-items:center;
+}
+
+select{
+    padding:8px 15px;
+    border-radius:50px;
+    background-color:transparent;
+    color:#fff;
+    border:1px solid #fff;
+    margin-right:10px;
+}
+
+.button-cta{
+    padding:12px 25px;
+    border-radius:50px;
+    background-color:var(--color-primary);
+    color:#fff;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.button-cta:hover{
+    background-color:var(--color-primary-dark);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+
+    background:linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("fondo.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+
+    padding:100px 60px;
+}
+
+.hero-content{
+    width:50%;
+}
+
+.hero-content h1{
+    font-size:5rem;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.hero-content h4{
+    font-size:1.8rem;
+    color:#eee;
+    line-height:1.5;
+    margin-bottom:30px;
+}
+
+.hero-image img{
+    width:450px;
+    border-radius:20px;
+}
+
+/* TIME */
+
+.section-time-remaining{
+    padding:80px 40px;
+    text-align:center;
+}
+
+.section-time-remaining h2{
+    font-size:3.5rem;
+    margin-bottom:40px;
+}
+
+.container-time-remaining{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.container-time{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.container-number{
+    display:flex;
+    gap:5px;
+}
+
+.container-number span{
+    background-color:var(--color-primary);
+    color:#fff;
+    font-size:3rem;
+    padding:15px 20px;
+    border-radius:10px;
+}
+
+.time-point{
+    font-size:4rem;
+    font-weight:bold;
+}
+
+/* CTA */
+
+.section-cta{
+    padding:80px 40px;
+    background-color:#f5f5f5;
+    text-align:center;
+}
+
+.section-cta h2{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.section-cta p{
+    width:60%;
+    margin:0 auto;
+    font-size:1.6rem;
+    color:#666;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.container-cta-input{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.container-cta-input input{
+    width:300px;
+    padding:15px;
+    border-radius:50px;
+    border:1px solid #ccc;
+}
+
+/* CHARACTERISTICS */
+
+.section-characteristics{
+    padding:80px 40px;
+}
+
+.container-characteristic{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    margin-bottom:80px;
+}
+
+.container-characteristic-image img{
+    width:350px;
+    border-radius:20px;
+}
+
+.container-characteristic-text h3{
+    font-size:3rem;
+}
+
+.container-characteristic-text p{
+    margin:20px 0;
+    font-size:1.6rem;
+    line-height:1.6;
+    color:#666;
+}
+
+.container-characteristic-text button{
+    padding:15px 30px;
+    border-radius:50px;
+    background-color:var(--color-primary);
+    color:#fff;
+}
+
+/* FOOTER */
+
+footer{
+    background-color:var(--color-primary);
+    height:250px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+footer h4{
+    font-size:3rem;
+    color:#fff;
+}
+
+footer p{
+    font-size:1.6rem;
+    color:#fff;
+    margin-top:10px;
+}
